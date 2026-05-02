@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="msapplication-tap-highlight" content="no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accediendo a la cámara con Apache Cordova</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Accediendo a la cámara con Apache Cordova</h1>
+
+        <button id="btnCapture">Capturar foto</button>
+
+        <div id="cameraContainer" class="hidden">
+            <video id="video" autoplay playsinline></video>
+            <button id="btnTakePhoto">Tomar foto</button>
+        </div>
+
+        <div id="previewContainer" class="hidden">
+            <canvas id="canvas" class="hidden"></canvas>
+            <img id="myImage" alt="Foto capturada">
+            <button id="btnSend" disabled>Enviar mi foto</button>
+        </div>
+    </div>
+
+    <script src="cordova.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
